@@ -1,6 +1,6 @@
 Welcome to the iybems wiki!
 
-/root/npc/npc -server=47.100.16.116:5121 -vkey=6ce7iivey46z5k1i
+/root/npc/npc -server=47.100.16.116:5024 -vkey=6ce7iivey46z5k1i
 
 docker: docker pull ffdfgdfg/npc
 
