@@ -6,7 +6,10 @@ docker: docker pull ffdfgdfg/npc
 
 https://hub.docker.com/r/ffdfgdfg/npc
 
-jun.cao home ----
+jun.cao home 
+----
 104.17.24.158 满足 20 Mbps带宽需求
+
 峰值速度 2705 kB/s
+
 总计用时 179 秒
