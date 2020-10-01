@@ -34,4 +34,10 @@ jun.cao home
 
 104.20.58.238 满足 20 Mbps带宽需求
 峰值速度 9110 kB/s
+
+/googleads.$~script,domain=~googleads.github.io
+/pagead/lvz?
+||google.com/pagead/
+||static.doubleclick.net^$domain=youtube.com
+||youtube.com/get_midroll_
 ```
