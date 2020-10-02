@@ -36,6 +36,11 @@ jun.cao home
 峰值速度 9110 kB/s
 
 
+第二次测试 104.20.51.7 不满足带宽需求,峰值速度 1188 kB/s
+第一次测试 104.20.56.45 不满足带宽需求,峰值速度 1189 kB/s
+第一次测试 104.20.48.77 不满足带宽需求,峰值速度 1189 kB/s
+
+
 https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=4003212
 
 /googleads.$~script,domain=~googleads.github.io
